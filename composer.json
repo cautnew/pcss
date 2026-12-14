@@ -1,9 +1,17 @@
 {
   "name": "cautnew/pcss",
-  "version": "1.0.0.1",
-  "description": "An easy way to create and manipulate CSS styles",
+  "version": "2.0.0",
+  "description": "Parse, search and edit CSS with PHP objects instead of string concatenation and regular expressions",
   "type": "library",
   "license": "MIT",
+  "keywords": [
+    "css",
+    "parser",
+    "stylesheet",
+    "selector",
+    "color",
+    "minify"
+  ],
   "authors": [
     {
       "name": "Felipe Martins",
