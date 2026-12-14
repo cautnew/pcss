@@ -1,0 +1,7 @@
+parameters:
+    level: max
+    # The lowest supported version, so that newer functions are reported.
+    phpVersion: 80400
+    paths:
+        - src
+        - tests

@@ -1,4 +1,5 @@
 .idea/*
 .vscode/*
-tests/*
 vendor
+.phpunit.cache
+.php-cs-fixer.cache
